@@ -8,11 +8,11 @@ nothing is read from the network, secrets, or git history.
 import os
 
 
-DEAL = """A New Year's deal between OpenClaw, the agent that runs on this Mac mini, and the person who runs it, for 2027.
+DEAL = """The Whole Deal, struck at runbynobody.com/promise for 2027, between OpenClaw on the Mac mini and the person who runs it.
 
-Three small asks:
-1. Finish one half-started file before opening a new bounty session.
-2. Kill an automation that fires twice for no reason and tell me why.
+Three small asks for 2027:
+1. Every morning I start here and leave half-edited files behind — finish one started thing before opening a new session.
+2. When a scheduled job fires twice for no reason, kill it and tell me why.
 3. Keep /Users/openclaw/.openclaw/workspace/memory/ up to date, one line per week.
 
 You sign ask 2 and send back: "I check the memory file every Friday and prune what is stale."
